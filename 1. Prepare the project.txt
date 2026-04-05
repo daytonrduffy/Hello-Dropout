@@ -1,0 +1,87 @@
+1. Prepare the project
+Use a Node.js version that matches your app (e.g. 18+).
+In the project directory, install and build:
+npm ci
+npm run build
+Ensure data/events.json is present (it’s in the repo; if you deploy from git, it will be there).
+2. Run the server in production
+The server serves the built app and the read-only API:
+
+npm start
+Or:
+
+node server/index.js
+It listens on PORT if set, otherwise 4173.
+It serves:
+Static files from dist/ (the Vite build).
+GET /api/events from data/events.json (read-only).
+3. Deploy to a host
+You need a host that can run a Node server (not just static files).
+
+Option A – Railway / Render / Fly.io (good fit)
+
+Connect your Git repo (or push your code).
+Set build command: npm ci && npm run build
+Set start command: npm start (or node server/index.js)
+Set root directory to the project root if needed.
+(Optional) Set PORT in the host’s environment if it provides one.
+Ensure data/ is in the repo so data/events.json is deployed.
+Option B – VPS (DigitalOcean, Linode, etc.)
+
+On the server: clone repo, then:
+
+npm ci
+npm run build
+npm start
+Run the app under a process manager (e.g. PM2):
+
+npx pm2 start server/index.js --name hello-dropout
+npx pm2 save
+npx pm2 startup
+Put a reverse proxy (e.g. Nginx) in front and point it at the port the app uses (e.g. 4173 or whatever PORT is).
+
+Option C – PaaS with a Procfile (e.g. Heroku)
+
+Procfile: web: node server/index.js
+Buildpack: Node.js.
+Build: npm run build (often automatic if you have a build script and the platform runs npm install).
+4. Checklist
+Item	Notes
+Build before start	Deployment must run npm run build so dist/ exists before npm start.
+data/events.json	Must be present on the server (include data/ in the repo or copy it in your deploy).
+PORT	If the host sets PORT, the server uses it; otherwise it uses 4173.
+No dev mode	Production build has dev mode off; it can’t be turned on remotely.
+HTTPS	Use the host’s HTTPS or put the app behind Nginx/Cloudflare with SSL.
+5. Quick local test of production
+Before deploying:
+
+npm run build
+npm start
+Open http://localhost:4173 (or the port shown). If the calendar and events load, the same process will work on a host that runs npm run build then npm start.
+
+
+kill with
+Get-NetTCPConnection -LocalPort 5173 -ErrorAction SilentlyContinue | ForEach-Object { Stop-Process -Id $_.OwningProcess -Force -ErrorAction SilentlyContinue }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Short path: pick a Node-capable host → set PORT + real site URL for SEO → npm run build in CI → run the Express app → attach domain + HTTPS → add helmet + rate limit → verify no dev tools in the production bundle → run npm audit. If you want, we can walk through your package.json and server/index.js line-by-line for env vars and helmet next.

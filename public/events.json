@@ -1,0 +1,190 @@
+{
+  "events": [
+    {
+      "type": "biweekly",
+      "title": "Make Some Noise (Season 4)",
+      "description": "Improvisers compete in sound-effect and voice challenges. Hosted by the cast of Dropout; new episode every other Monday.",
+      "startDate": "2025-10-13",
+      "episodeCount": 15,
+      "releaseTime": "18:00",
+      "releaseTimezone": "America/Chicago"
+    },
+    {
+      "type": "biweekly",
+      "title": "Um, Actually (Season 11)",
+      "description": "Nerd-culture trivia game where contestants correct deliberately wrong statements. Hosted by Ify Nwadiwe with Brian David Gilbert; Tournament of Champions season. New episode every other Tuesday.",
+      "startDate": "2026-01-20",
+      "episodeCount": 12,
+      "releaseTime": "18:00",
+      "releaseTimezone": "America/Chicago"
+    },
+    {
+      "type": "biweekly",
+      "title": "Very Important People (Season 3)",
+      "description": "Comedians get makeovers and become new characters for fully improvised interviews with host Vic Michaelis. New episode every other Thursday.",
+      "startDate": "2025-12-04",
+      "episodeCount": 15,
+      "releaseTime": "18:00",
+      "releaseTimezone": "America/Chicago"
+    },
+    {
+      "type": "biweekly",
+      "title": "Parlor Room (Season 2)",
+      "description": "Board game comedy series hosted by Becca Scott. Comedians play board and card games like Balderdash, Cosmic Encounter, and Blood on the Clocktower. New episode every other Thursday.",
+      "startDate": "2026-03-19",
+      "episodeCount": 13,
+      "releaseTime": "18:00",
+      "releaseTimezone": "America/Chicago"
+    },
+    {
+      "type": "biweekly",
+      "title": "Don't Hug Me I'm Scared (TV series)",
+      "description": "Surrealist puppet comedy-horror from Becky Sloan and Joseph Pelling. Dropout streams the Channel 4 series in North America. Series premiere March 20, 2026; six episodes, new episode every other week.",
+      "startDate": "2026-03-20",
+      "episodeCount": 6,
+      "releaseTime": "18:00",
+      "releaseTimezone": "America/Chicago"
+    },
+    {
+      "type": "biweekly",
+      "title": "Toonout",
+      "description": "Dropout's first original animated shorts anthology — independent animated shorts from guest animators (incl. talent from Amphibia, Spider-Verse, Big City Greens, and more). Premieres March 24, 2026; 25 shorts, new episode every other Tuesday.",
+      "startDate": "2026-03-24",
+      "episodeCount": 25,
+      "releaseTime": "18:00",
+      "releaseTimezone": "America/Chicago"
+    },
+    {
+      "type": "weekly",
+      "title": "Dimension 20: Gladlands (Season 27)",
+      "description": "Main campaign — fantasy tabletop comedy. Six episodes; new episode Wednesdays during the season.",
+      "startDate": "2026-01-07",
+      "episodeCount": 6,
+      "releaseTime": "18:00",
+      "releaseTimezone": "America/Chicago"
+    },
+    {
+      "type": "weekly",
+      "title": "Dimension 20: City Council of Darkness",
+      "description": "Vampire: The Masquerade campaign — exiled goth vampires run a small-town city council. GM Brennan Lee Mulligan; collaboration with White Wolf. New episode weekly on Wednesdays.",
+      "startDate": "2026-04-08",
+      "episodeCount": 14,
+      "releaseTime": "18:00",
+      "releaseTimezone": "America/Chicago"
+    },
+    {
+      "type": "flexible",
+      "title": "Adventuring Party",
+      "description": "Dimension 20 talkback — airs the day after each main campaign episode. One show in the data; each talkback still appears on the calendar on its date.",
+      "startDate": "2026-01-08",
+      "releaseTime": "18:00",
+      "releaseTimezone": "America/Chicago",
+      "episodes": [
+        { "date": "2026-01-08", "title": "Gladlands — E1 talkback", "description": "After Dimension 20: Gladlands episode 1." },
+        { "date": "2026-01-15", "title": "Gladlands — E2 talkback", "description": "After Gladlands episode 2." },
+        { "date": "2026-01-22", "title": "Gladlands — E3 talkback", "description": "After Gladlands episode 3." },
+        { "date": "2026-01-29", "title": "Gladlands — E4 talkback", "description": "After Gladlands episode 4." },
+        { "date": "2026-02-05", "title": "Gladlands — E5 talkback", "description": "After Gladlands episode 5." },
+        { "date": "2026-02-12", "title": "Gladlands — E6 talkback", "description": "After Gladlands episode 6 (finale)." },
+        { "date": "2026-04-09", "title": "City Council of Darkness — E1 talkback", "description": "After City Council of Darkness episode 1." },
+        { "date": "2026-04-16", "title": "City Council of Darkness — E2 talkback", "description": "After episode 2." },
+        { "date": "2026-04-23", "title": "City Council of Darkness — E3 talkback", "description": "After episode 3." },
+        { "date": "2026-04-30", "title": "City Council of Darkness — E4 talkback", "description": "After episode 4." },
+        { "date": "2026-05-07", "title": "City Council of Darkness — E5 talkback", "description": "After episode 5." },
+        { "date": "2026-05-14", "title": "City Council of Darkness — E6 talkback", "description": "After episode 6." },
+        { "date": "2026-05-21", "title": "City Council of Darkness — E7 talkback", "description": "After episode 7." },
+        { "date": "2026-05-28", "title": "City Council of Darkness — E8 talkback", "description": "After episode 8." },
+        { "date": "2026-06-04", "title": "City Council of Darkness — E9 talkback", "description": "After episode 9." },
+        { "date": "2026-06-11", "title": "City Council of Darkness — E10 talkback", "description": "After episode 10." },
+        { "date": "2026-06-18", "title": "City Council of Darkness — E11 talkback", "description": "After episode 11." },
+        { "date": "2026-06-25", "title": "City Council of Darkness — E12 talkback", "description": "After episode 12." },
+        { "date": "2026-07-02", "title": "City Council of Darkness — E13 talkback", "description": "After episode 13." },
+        { "date": "2026-07-09", "title": "City Council of Darkness — E14 talkback", "description": "After episode 14 (finale)." }
+      ]
+    },
+    {
+      "type": "biweekly",
+      "title": "VIP Last Looks (Season 3)",
+      "description": "Behind-the-scenes makeup and transformation for Very Important People Season 3. Airs the day after each VIP episode.",
+      "startDate": "2025-12-05",
+      "episodeCount": 15,
+      "releaseTime": "18:00",
+      "releaseTimezone": "America/Chicago"
+    },
+    {
+      "type": "flexible",
+      "title": "Adventuring Academy (Season 7)",
+      "description": "Brennan Lee Mulligan interviews guests about improv, RPGs, and performance. Irregular cadence; episodes without a confirmed date are listed below instead of on the grid.",
+      "startDate": "2026-02-20",
+      "releaseTime": "18:00",
+      "releaseTimezone": "America/Chicago",
+      "episodes": [
+        {
+          "date": "2026-02-20",
+          "title": "E1 — Bandaid on a Bowling Ball (with Vic Michaelis)",
+          "description": "Brennan Lee Mulligan and Vic Michaelis on improv, control, and RPGs. Confirmed Dropout date."
+        },
+        {
+          "date": "2026-03-23",
+          "title": "E2 — Getting Thrown to the Wolves (with Robbie Daymond)",
+          "description": "Brennan and Robbie Daymond on TTRPG origins and more. Date per next-episode.net; confirm on Dropout if it moves."
+        },
+        {
+          "title": "E3 — TBD",
+          "description": "Title and date not officially listed yet. Add a date field when Dropout announces."
+        },
+        {
+          "title": "E4 — TBD",
+          "description": "Update title, description, and date when announced."
+        },
+        {
+          "title": "E5 — TBD",
+          "description": "Update when announced."
+        },
+        {
+          "title": "E6 — TBD",
+          "description": "Update when announced."
+        },
+        {
+          "title": "E7 — TBD",
+          "description": "Update when announced."
+        },
+        {
+          "title": "E8 — TBD",
+          "description": "Update when announced."
+        },
+        {
+          "title": "E9 — TBD (finale)",
+          "description": "Update when announced."
+        }
+      ]
+    },
+    {
+      "type": "once",
+      "title": "Dropout Presents: Demi Adejuyigbe — Is Going to Do One (1) Backflip",
+      "description": "Comedy special. Demi Adejuyigbe explores authenticity through original songs, comedic bits, and a single backflip.",
+      "startDate": "2025-11-19",
+      "episodeCount": 1,
+      "releaseTime": "18:00",
+      "releaseTimezone": "America/Chicago"
+    },
+    {
+      "type": "once",
+      "title": "Dropout Presents: Aparna Nancherla — Hopeful Potato",
+      "description": "Comedy special. Aparna Nancherla on social anxiety, relationship dynamics, and the benefits of aging.",
+      "startDate": "2025-12-15",
+      "episodeCount": 1,
+      "releaseTime": "18:00",
+      "releaseTimezone": "America/Chicago"
+    },
+    {
+      "type": "once",
+      "title": "Dropout Presents: Mark Vigeant — The Best Man Show",
+      "description": "Comedy special. Mark Vigeant examines loneliness, toxic masculinity, and the meaning of love as best man Paul Rose.",
+      "startDate": "2026-02-25",
+      "episodeCount": 1,
+      "releaseTime": "18:00",
+      "releaseTimezone": "America/Chicago"
+    }
+  ]
+}
